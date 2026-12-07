@@ -1,87 +1,6 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-07",
  "events": [
-  {
-   "title": "Smooth Salsa & Bachata Nights",
-   "venue": "Brasserie de l'Arrêt, Eich",
-   "city": "Luxemburgo",
-   "date": "2026-12-04",
-   "time": "20:30",
-   "url": "https://www.facebook.com/events/1104937559243888/",
-   "source": "Alkemia Dance School"
-  },
-  {
-   "title": "Brussels Salsa Marathon",
-   "venue": "The Backyard, Drogenbos",
-   "city": "Bruselas",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "url": "https://www.facebook.com/events/2276126276191945/",
-   "source": "The Backyard - Brussels"
-  },
-  {
-   "title": "Viernes After Work Fiesta Caribeña",
-   "venue": "Bandido Valencia",
-   "city": "Valencia",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "url": "https://www.facebook.com/events/1801818014301735/1801818110968392/",
-   "source": "Salseando Hasta El Amanecer"
-  },
-  {
-   "title": "Stage de danses traditionnelles cubaines",
-   "venue": "Danse-Salsa.lu, Eich",
-   "city": "Luxemburgo",
-   "date": "2026-12-05",
-   "time": "12:00",
-   "url": "https://www.facebook.com/events/1104523429225145/",
-   "source": "Danse-Salsa.lu"
-  },
-  {
-   "title": "Fiesta Caribeña en Bandido",
-   "venue": "Bandido Valencia",
-   "city": "Valencia",
-   "date": "2026-12-05",
-   "time": "17:45",
-   "url": "https://www.facebook.com/events/1412926787454302/1412926870787627/",
-   "source": "Salseando Hasta El Amanecer"
-  },
-  {
-   "title": "Tardeos Disco Q Pedralbes",
-   "venue": "DiscoQ, Pedralbes",
-   "city": "Barcelona",
-   "date": "2026-12-05",
-   "time": "18:00",
-   "url": "https://www.facebook.com/events/1130983783031460/",
-   "source": "Club Friendsteam.com"
-  },
-  {
-   "title": "Lebanese Buffet · Salsa & Bachata Party",
-   "venue": "Phenicia Restaurant, Kirchberg",
-   "city": "Luxemburgo",
-   "date": "2026-12-05",
-   "time": "19:30",
-   "url": "https://www.facebook.com/events/2365252477625322/",
-   "source": "Narrative Dance School"
-  },
-  {
-   "title": "Bachamia · Le Cadre",
-   "venue": "BachamÍa, Rue de Tolbiac",
-   "city": "París",
-   "date": "2026-12-05",
-   "time": "19:45",
-   "url": "https://www.facebook.com/events/1131854196404403/",
-   "source": "BachamÍa"
-  },
-  {
-   "title": "Fiesta Caribeña en Tulum Valencia",
-   "venue": "Tulum Valencia",
-   "city": "Valencia",
-   "date": "2026-12-06",
-   "time": "17:30",
-   "url": "https://www.facebook.com/events/1124999149964493/1124999229964485/",
-   "source": "Salseando Hasta El Amanecer"
-  },
   {
    "title": "Agua · Cours et soirée Rooftop",
    "venue": "Quai Anatole France, Paris",
@@ -90,6 +9,15 @@
    "time": "18:45",
    "url": "https://www.facebook.com/events/1404925658282779/1404925771616101/",
    "source": "Agua Party Paris"
+  },
+  {
+   "title": "Salsa vs Bachata · Sala Vivaldi",
+   "venue": "Sala Vivaldi, Barcelona",
+   "city": "Barcelona",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "url": "https://www.facebook.com/events/1151100304345733",
+   "source": "Multicultural Salsa&Bachata in Barcelona"
   },
   {
    "title": "DITC · Brice & Manue",
@@ -110,6 +38,15 @@
    "source": "Salsa Spain"
   },
   {
+   "title": "Viernes After Work Fiesta Caribeña",
+   "venue": "Bandido Valencia",
+   "city": "Valencia",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://www.facebook.com/events/1801818014301735/1801818104301726/",
+   "source": "Salseando Hasta El Amanecer"
+  },
+  {
    "title": "100% Bachata Night",
    "venue": "Brasserie de l'Arrêt, Merl",
    "city": "Luxemburgo",
@@ -119,6 +56,15 @@
    "source": "LBF Dance School"
   },
   {
+   "title": "Fiesta Caribeña en Bandido",
+   "venue": "Bandido Valencia",
+   "city": "Valencia",
+   "date": "2026-12-12",
+   "time": "17:45",
+   "url": "https://www.facebook.com/events/1412926787454302/1412926900787624/",
+   "source": "Salseando Hasta El Amanecer"
+  },
+  {
    "title": "Alkemia's Christmas Dinner & Party",
    "venue": "Restaurant La Duchessa, Gasperich",
    "city": "Luxemburgo",
@@ -126,6 +72,15 @@
    "time": "19:00",
    "url": "https://www.facebook.com/events/2989128788152260/",
    "source": "Alkemia Dance School"
+  },
+  {
+   "title": "Bachamia · Guider et suivre",
+   "venue": "BachamÍa, Rue de Tolbiac",
+   "city": "París",
+   "date": "2026-12-12",
+   "time": "19:05",
+   "url": "https://www.facebook.com/events/4533752526876347",
+   "source": "BachamÍa"
   },
   {
    "title": "CubaYork Christmas Domingo Latino",
@@ -144,6 +99,15 @@
    "time": "16:30",
    "url": "https://www.facebook.com/events/1827550378294869/",
    "source": "Loco Valencia Salsa"
+  },
+  {
+   "title": "Fiesta Caribeña en Tulum Valencia",
+   "venue": "Tulum Valencia",
+   "city": "Valencia",
+   "date": "2026-12-13",
+   "time": "17:30",
+   "url": "https://www.facebook.com/events/1124999149964493/1124999186631156/",
+   "source": "Salseando Hasta El Amanecer"
   },
   {
    "title": "DITC · Big 3",
@@ -173,6 +137,15 @@
    "source": "The Backyard - Brussels"
   },
   {
+   "title": "Dinar de Nadal i Festa del Club",
+   "venue": "Mirabé, Barcelona",
+   "city": "Barcelona",
+   "date": "2026-12-20",
+   "time": "14:30",
+   "url": "https://www.facebook.com/events/1990334788593623",
+   "source": "Club Friendsteam.com"
+  },
+  {
    "title": "Festa i Sopar Cap d'Any",
    "venue": "Hilton Barcelona",
    "city": "Barcelona",
@@ -180,6 +153,15 @@
    "time": "21:00",
    "url": "https://www.facebook.com/events/29170770289174967/",
    "source": "Club Friendsteam.com"
+  },
+  {
+   "title": "Bachamia 10 ans, avec Shama",
+   "venue": "BachamÍa, Rue de Tolbiac",
+   "city": "París",
+   "date": "2027-01-02",
+   "time": "19:45",
+   "url": "https://www.facebook.com/events/4496430897279844",
+   "source": "BachamÍa"
   },
   {
    "title": "GRIDX After Six · SBK",
@@ -207,6 +189,24 @@
    "time": "15:00",
    "url": "https://www.facebook.com/events/26025805837091192/",
    "source": "Paris Afro Latin Congress"
+  },
+  {
+   "title": "Salsa Sunrise Party",
+   "venue": "The Backyard, Drogenbos",
+   "city": "Bruselas",
+   "date": "2027-03-20",
+   "time": "14:00",
+   "url": "https://www.facebook.com/events/2124738158431606",
+   "source": "The Backyard - Brussels"
+  },
+  {
+   "title": "Mama Shelter Domingo Experience",
+   "venue": "Mama Shelter, Kirchberg",
+   "city": "Luxemburgo",
+   "date": "2027-04-25",
+   "time": "16:00",
+   "url": "https://www.facebook.com/events/1775358106839771",
+   "source": "Lux Bachata"
   },
   {
    "title": "The Backyard Salsa Camp",
