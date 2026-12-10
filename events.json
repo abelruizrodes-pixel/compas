@@ -1,32 +1,14 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "events": [
-  {
-   "title": "Agua · Cours et soirée Rooftop",
-   "venue": "Quai Anatole France, Paris",
-   "city": "París",
-   "date": "2026-12-08",
-   "time": "18:45",
-   "url": "https://www.facebook.com/events/1404925658282779/1404925771616101/",
-   "source": "Agua Party Paris"
-  },
   {
    "title": "Salsa vs Bachata · Sala Vivaldi",
    "venue": "Sala Vivaldi, Barcelona",
    "city": "Barcelona",
-   "date": "2026-12-08",
+   "date": "2026-12-10",
    "time": "21:00",
-   "url": "https://www.facebook.com/events/1151100304345733",
+   "url": "https://www.facebook.com/events/1682705642721470/",
    "source": "Multicultural Salsa&Bachata in Barcelona"
-  },
-  {
-   "title": "DITC · Brice & Manue",
-   "venue": "Sensation Dance School, Tolbiac",
-   "city": "París",
-   "date": "2026-12-09",
-   "time": "20:00",
-   "url": "https://www.facebook.com/events/1131316246423490/",
-   "source": "Dance In The City - DITC"
   },
   {
    "title": "Salsa Spain World Congress 2026",
@@ -38,13 +20,13 @@
    "source": "Salsa Spain"
   },
   {
-   "title": "Viernes After Work Fiesta Caribeña",
-   "venue": "Bandido Valencia",
-   "city": "Valencia",
+   "title": "Tardeos Disco Q Pedralbes",
+   "venue": "Disco Q Pedralbes, Barcelona",
+   "city": "Barcelona",
    "date": "2026-12-11",
-   "time": "19:00",
-   "url": "https://www.facebook.com/events/1801818014301735/1801818104301726/",
-   "source": "Salseando Hasta El Amanecer"
+   "time": "18:00",
+   "url": "https://www.facebook.com/events/2140278719941105/",
+   "source": "Club Friendsteam.com"
   },
   {
    "title": "100% Bachata Night",
@@ -56,13 +38,22 @@
    "source": "LBF Dance School"
   },
   {
-   "title": "Fiesta Caribeña en Bandido",
-   "venue": "Bandido Valencia",
+   "title": "Fiesta Caribeña en Cachao",
+   "venue": "Cachao Valencia",
    "city": "Valencia",
    "date": "2026-12-12",
    "time": "17:45",
-   "url": "https://www.facebook.com/events/1412926787454302/1412926900787624/",
+   "url": "https://www.facebook.com/events/1412926787454302/",
    "source": "Salseando Hasta El Amanecer"
+  },
+  {
+   "title": "Tardeos Disco Q Pedralbes",
+   "venue": "Disco Q Pedralbes, Barcelona",
+   "city": "Barcelona",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://www.facebook.com/events/1195821033130400/",
+   "source": "Club Friendsteam.com"
   },
   {
    "title": "Alkemia's Christmas Dinner & Party",
@@ -106,8 +97,26 @@
    "city": "Valencia",
    "date": "2026-12-13",
    "time": "17:30",
-   "url": "https://www.facebook.com/events/1124999149964493/1124999186631156/",
+   "url": "https://www.facebook.com/events/1124999149964493/",
    "source": "Salseando Hasta El Amanecer"
+  },
+  {
+   "title": "Agua Domingo · Soirée du dimanche",
+   "venue": "Quai de la Photo, Paris",
+   "city": "París",
+   "date": "2026-12-13",
+   "time": "18:45",
+   "url": "https://www.facebook.com/events/29381044781507343/",
+   "source": "Agua Party Paris"
+  },
+  {
+   "title": "Agua · Cours et soirée Rooftop",
+   "venue": "Quai Anatole France, Paris",
+   "city": "París",
+   "date": "2026-12-15",
+   "time": "18:45",
+   "url": "https://www.facebook.com/events/1404925658282779/",
+   "source": "Agua Party Paris"
   },
   {
    "title": "DITC · Big 3",
@@ -135,6 +144,15 @@
    "time": "14:00",
    "url": "https://www.facebook.com/events/1465860638573109/",
    "source": "The Backyard - Brussels"
+  },
+  {
+   "title": "Bachamia · Sublimer les accents",
+   "venue": "BachamÍa, Rue de Tolbiac",
+   "city": "París",
+   "date": "2026-12-19",
+   "time": "19:45",
+   "url": "https://www.facebook.com/events/2299662563940404/",
+   "source": "BachamÍa"
   },
   {
    "title": "Dinar de Nadal i Festa del Club",
@@ -182,12 +200,21 @@
    "source": "Club Friendsteam.com"
   },
   {
+   "title": "KIM · Kizomba Internacional Madrid",
+   "venue": "Madrid",
+   "city": "Madrid",
+   "date": "2027-03-12",
+   "time": "12:00",
+   "url": "https://www.facebook.com/events/1413054109747861/",
+   "source": "Sbk Europe"
+  },
+  {
    "title": "Paris Afro Latin Congress",
    "venue": "Paris Marriott CDG, Roissy",
    "city": "París",
    "date": "2027-03-19",
    "time": "15:00",
-   "url": "https://www.facebook.com/events/26025805837091192/",
+   "url": "https://www.facebook.com/events/950162434171535/",
    "source": "Paris Afro Latin Congress"
   },
   {
@@ -224,15 +251,6 @@
    "date": "2027-08-06",
    "time": "22:00",
    "url": "https://www.facebook.com/events/1032505539640315/",
-   "source": "The Backyard - Brussels"
-  },
-  {
-   "title": "Brussels Salsa Marathon Ed. 09",
-   "venue": "The Backyard, Drogenbos",
-   "city": "Bruselas",
-   "date": "2027-12-03",
-   "time": "19:00",
-   "url": "https://www.facebook.com/events/1590667392294407",
    "source": "The Backyard - Brussels"
   }
  ]
