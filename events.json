@@ -1,1 +1,194 @@
-{"updated":"2026-12-17","events":[{"city":"Barcelona","date":"2026-12-17","source":"Multicultural Salsa&Bachata in Barcelona","time":"21:00","title":"Salsa vs Bachata · Sala Vivaldi","url":"https://www.facebook.com/events/1682705642721470/","venue":"Sala Vivaldi, Barcelona"},{"city":"Luxemburgo","date":"2026-12-18","source":"Ahinama","time":"20:00","title":"Weekend 100% cubain","url":"https://www.facebook.com/events/1785800006072481/","venue":"Brasserie de l'Arrêt, Merl"},{"city":"Bruselas","date":"2026-12-19","source":"The Backyard - Brussels","time":"14:00","title":"Salsa Chill Bootcamp","url":"https://www.facebook.com/events/1465860638573109/","venue":"The Backyard, Drogenbos"},{"city":"Valencia","date":"2026-12-19","source":"Salseando Hasta El Amanecer","time":"17:45","title":"Fiesta Caribeña en Cachao","url":"https://www.facebook.com/events/1412926787454302/","venue":"Cachao Valencia"},{"city":"Barcelona","date":"2026-12-19","source":"Club Friendsteam.com","time":"18:00","title":"Tardeos Disco Q Pedralbes","url":"https://www.facebook.com/events/1677774453883533/","venue":"Disco Q Pedralbes, Barcelona"},{"city":"París","date":"2026-12-19","source":"BachamÍa","time":"19:45","title":"Bachamia · Sublimer les accents","url":"https://www.facebook.com/events/2299662563940404/","venue":"BachamÍa, Rue de Tolbiac"},{"city":"Barcelona","date":"2026-12-20","source":"Club Friendsteam.com","time":"14:30","title":"Dinar de Nadal i Festa del Club","url":"https://www.facebook.com/events/1990334788593623","venue":"Mirabé, Barcelona"},{"city":"Valencia","date":"2026-12-20","source":"Salseando Hasta El Amanecer","time":"17:30","title":"Fiesta Caribeña en Tulum Valencia","url":"https://www.facebook.com/events/1124999149964493/","venue":"Tulum Valencia"},{"city":"París","date":"2026-12-20","source":"Agua Party Paris","time":"18:45","title":"Agua Domingo · Soirée du dimanche","url":"https://www.facebook.com/events/29381044781507343/","venue":"Quai de la Photo, Paris"},{"city":"París","date":"2026-12-22","source":"Agua Party Paris","time":"18:45","title":"Agua · Cours et soirée Rooftop","url":"https://www.facebook.com/events/1404925658282779/","venue":"Quai Anatole France, Paris"},{"title":"DITC · Soirée de Noël","venue":"105 rue de Tolbiac, Paris 13e","city":"París","date":"2026-12-23","time":"20:00","url":"https://www.facebook.com/events/3815076002002552/","source":"Dance In The City - DITC"},{"city":"Valencia","date":"2026-12-25","source":"Salseando Hasta El Amanecer","time":"19:00","title":"Viernes After Work Fiesta Caribeña","url":"https://www.facebook.com/events/1801818014301735/","venue":"Bandido Valencia"},{"title":"Bachamia · Noël","venue":"BachamÍa, Rue de Tolbiac","city":"París","date":"2026-12-26","time":"19:45","url":"https://www.facebook.com/events/2283999345494678/","source":"BachamÍa"},{"city":"Barcelona","date":"2026-12-31","source":"Club Friendsteam.com","time":"21:00","title":"Festa i Sopar Cap d'Any","url":"https://www.facebook.com/events/29170770289174967/","venue":"Hilton Barcelona"},{"city":"París","date":"2027-01-02","source":"BachamÍa","time":"19:45","title":"Bachamia 10 ans, avec Shama","url":"https://www.facebook.com/events/4496430897279844","venue":"BachamÍa, Rue de Tolbiac"},{"title":"LBF · 100% Bachata Night","venue":"Brasserie de l'Arrêt, Merl","city":"Luxemburgo","date":"2027-01-02","time":"20:00","url":"https://www.facebook.com/events/1727189932396681/","source":"LBF Dance School"},{"city":"Luxemburgo","date":"2027-01-07","source":"Lux Bachata","time":"19:00","title":"GRIDX After Six · SBK","url":"https://www.facebook.com/events/2397924354332706","venue":"GRIDX, Reckange-sur-Mess"},{"title":"Luxembourg SBK Destination 2027","venue":"Qosqo, Place d'Armes","city":"Luxemburgo","date":"2027-01-08","time":"18:00","url":"https://www.facebook.com/events/2164966818238910/","source":"Lux Bachata"},{"city":"Barcelona","date":"2027-01-08","source":"Club Friendsteam.com","time":"20:00","title":"Divendres Ballem · Nova Temporada","url":"https://www.facebook.com/events/1633683037774159/","venue":"Casino Barcelona"},{"city":"Barcelona","date":"2027-01-16","source":"Club Friendsteam.com","time":"21:30","title":"Sopar + Festa Cumple Gavi","url":"https://www.facebook.com/events/1110913318605039/","venue":"Sala Vivaldi, Barcelona"},{"city":"Madrid","date":"2027-03-12","source":"Sbk Europe","time":"12:00","title":"KIM · Kizomba Internacional Madrid","url":"https://www.facebook.com/events/1413054109747861/","venue":"Madrid"},{"city":"París","date":"2027-03-19","source":"Paris Afro Latin Congress","time":"15:00","title":"Paris Afro Latin Congress","url":"https://www.facebook.com/events/950162434171535/","venue":"Paris Marriott CDG, Roissy"},{"city":"Bruselas","date":"2027-03-20","source":"The Backyard - Brussels","time":"14:00","title":"Salsa Sunrise Party","url":"https://www.facebook.com/events/2124738158431606","venue":"The Backyard, Drogenbos"},{"city":"Luxemburgo","date":"2027-04-25","source":"Lux Bachata","time":"16:00","title":"Mama Shelter Domingo Experience","url":"https://www.facebook.com/events/1775358106839771","venue":"Mama Shelter, Kirchberg"},{"city":"Bruselas","date":"2027-07-03","source":"The Backyard - Brussels","time":"11:00","title":"The Backyard Salsa Camp","url":"https://www.facebook.com/events/1860141301613747/","venue":"The Backyard, Drogenbos"},{"city":"Bruselas","date":"2027-08-06","source":"The Backyard - Brussels","time":"22:00","title":"Brussels Retro Salsa Fest 4","url":"https://www.facebook.com/events/1032505539640315/","venue":"The Backyard, Drogenbos"}]}
+{
+  "updated": "2026-12-21",
+  "events": [
+    {
+      "title": "Agua · Cours et soirée Rooftop",
+      "venue": "Quai Anatole France, Paris",
+      "city": "París",
+      "date": "2026-12-22",
+      "time": "18:45",
+      "url": "https://www.facebook.com/events/1404925658282779/",
+      "source": "Agua Party Paris"
+    },
+    {
+      "title": "Salsa vs Bachata · Pre-Christmas Party",
+      "venue": "Sala Vivaldi, Barcelona",
+      "city": "Barcelona",
+      "date": "2026-12-22",
+      "time": "21:00",
+      "url": "https://www.facebook.com/events/1158728976999346/",
+      "source": "Multicultural Salsa&Bachata in Barcelona"
+    },
+    {
+      "title": "DITC · Soirée de Noël",
+      "venue": "105 rue de Tolbiac, Paris 13e",
+      "city": "París",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "url": "https://www.facebook.com/events/3815076002002552/",
+      "source": "Dance In The City - DITC"
+    },
+    {
+      "title": "Viernes After Work Fiesta Caribeña",
+      "venue": "Bandido Valencia",
+      "city": "Valencia",
+      "date": "2026-12-25",
+      "time": "19:00",
+      "url": "https://www.facebook.com/events/1801818014301735/",
+      "source": "Salseando Hasta El Amanecer"
+    },
+    {
+      "title": "Fiesta Caribeña en Cachao",
+      "venue": "Cachao Valencia",
+      "city": "Valencia",
+      "date": "2026-12-26",
+      "time": "17:45",
+      "url": "https://www.facebook.com/events/1412926787454302/",
+      "source": "Salseando Hasta El Amanecer"
+    },
+    {
+      "title": "Tardeos Disco Q Pedralbes · Sant Esteve",
+      "venue": "Disco Q Pedralbes, Barcelona",
+      "city": "Barcelona",
+      "date": "2026-12-26",
+      "time": "18:00",
+      "url": "https://www.facebook.com/events/1535288711798965/",
+      "source": "Club Friendsteam.com"
+    },
+    {
+      "title": "Bachamia · Noël",
+      "venue": "BachamÍa, Rue de Tolbiac",
+      "city": "París",
+      "date": "2026-12-26",
+      "time": "19:45",
+      "url": "https://www.facebook.com/events/2283999345494678/",
+      "source": "BachamÍa"
+    },
+    {
+      "title": "Fiesta Caribeña en Tulum Valencia",
+      "venue": "Tulum Valencia",
+      "city": "Valencia",
+      "date": "2026-12-27",
+      "time": "17:30",
+      "url": "https://www.facebook.com/events/1124999149964493/",
+      "source": "Salseando Hasta El Amanecer"
+    },
+    {
+      "title": "Festa i Sopar Cap d'Any",
+      "venue": "Hilton Barcelona",
+      "city": "Barcelona",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "url": "https://www.facebook.com/events/29170770289174967/",
+      "source": "Club Friendsteam.com"
+    },
+    {
+      "title": "Bachamia 10 ans, avec Shama",
+      "venue": "BachamÍa, Rue de Tolbiac",
+      "city": "París",
+      "date": "2027-01-02",
+      "time": "19:45",
+      "url": "https://www.facebook.com/events/4496430897279844",
+      "source": "BachamÍa"
+    },
+    {
+      "title": "LBF · 100% Bachata Night",
+      "venue": "Brasserie de l'Arrêt, Merl",
+      "city": "Luxemburgo",
+      "date": "2027-01-02",
+      "time": "20:00",
+      "url": "https://www.facebook.com/events/1727189932396681/",
+      "source": "LBF Dance School"
+    },
+    {
+      "title": "GRIDX After Six · SBK",
+      "venue": "GRIDX, Reckange-sur-Mess",
+      "city": "Luxemburgo",
+      "date": "2027-01-07",
+      "time": "19:00",
+      "url": "https://www.facebook.com/events/2397924354332706",
+      "source": "Lux Bachata"
+    },
+    {
+      "title": "Luxembourg SBK Destination 2027",
+      "venue": "Qosqo, Place d'Armes",
+      "city": "Luxemburgo",
+      "date": "2027-01-08",
+      "time": "18:00",
+      "url": "https://www.facebook.com/events/2164966818238910/",
+      "source": "Lux Bachata"
+    },
+    {
+      "title": "Divendres Ballem · Nova Temporada",
+      "venue": "Casino Barcelona",
+      "city": "Barcelona",
+      "date": "2027-01-08",
+      "time": "20:00",
+      "url": "https://www.facebook.com/events/1633683037774159/",
+      "source": "Club Friendsteam.com"
+    },
+    {
+      "title": "Sopar + Festa Cumple Gavi",
+      "venue": "Sala Vivaldi, Barcelona",
+      "city": "Barcelona",
+      "date": "2027-01-16",
+      "time": "21:30",
+      "url": "https://www.facebook.com/events/1110913318605039/",
+      "source": "Club Friendsteam.com"
+    },
+    {
+      "title": "KIM · Kizomba Internacional Madrid",
+      "venue": "Madrid",
+      "city": "Madrid",
+      "date": "2027-03-12",
+      "time": "12:00",
+      "url": "https://www.facebook.com/events/1413054109747861/",
+      "source": "Sbk Europe"
+    },
+    {
+      "title": "Paris Afro Latin Congress",
+      "venue": "Paris Marriott CDG, Roissy",
+      "city": "París",
+      "date": "2027-03-19",
+      "time": "15:00",
+      "url": "https://www.facebook.com/events/950162434171535/",
+      "source": "Paris Afro Latin Congress"
+    },
+    {
+      "title": "Salsa Sunrise Party",
+      "venue": "The Backyard, Drogenbos",
+      "city": "Bruselas",
+      "date": "2027-03-20",
+      "time": "14:00",
+      "url": "https://www.facebook.com/events/2124738158431606",
+      "source": "The Backyard - Brussels"
+    },
+    {
+      "title": "Mama Shelter Domingo Experience",
+      "venue": "Mama Shelter, Kirchberg",
+      "city": "Luxemburgo",
+      "date": "2027-04-25",
+      "time": "16:00",
+      "url": "https://www.facebook.com/events/1775358106839771",
+      "source": "Lux Bachata"
+    },
+    {
+      "title": "The Backyard Salsa Camp",
+      "venue": "The Backyard, Drogenbos",
+      "city": "Bruselas",
+      "date": "2027-07-03",
+      "time": "11:00",
+      "url": "https://www.facebook.com/events/1860141301613747/",
+      "source": "The Backyard - Brussels"
+    },
+    {
+      "title": "Brussels Retro Salsa Fest 4",
+      "venue": "The Backyard, Drogenbos",
+      "city": "Bruselas",
+      "date": "2027-08-06",
+      "time": "22:00",
+      "url": "https://www.facebook.com/events/1032505539640315/",
+      "source": "The Backyard - Brussels"
+    }
+  ]
+}
