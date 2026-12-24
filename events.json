@@ -1,35 +1,17 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "events": [
     {
-      "title": "Agua · Cours et soirée Rooftop",
-      "venue": "Quai Anatole France, Paris",
-      "city": "París",
-      "date": "2026-12-22",
-      "time": "18:45",
-      "url": "https://www.facebook.com/events/1404925658282779/",
-      "source": "Agua Party Paris"
-    },
-    {
-      "title": "Salsa vs Bachata · Pre-Christmas Party",
+      "title": "Salsa vs Bachata · Christmas AfterParty",
       "venue": "Sala Vivaldi, Barcelona",
       "city": "Barcelona",
-      "date": "2026-12-22",
-      "time": "21:00",
-      "url": "https://www.facebook.com/events/1158728976999346/",
+      "date": "2026-12-24",
+      "time": "23:30",
+      "url": "https://www.facebook.com/events/1951775405791424/",
       "source": "Multicultural Salsa&Bachata in Barcelona"
     },
     {
-      "title": "DITC · Soirée de Noël",
-      "venue": "105 rue de Tolbiac, Paris 13e",
-      "city": "París",
-      "date": "2026-12-23",
-      "time": "20:00",
-      "url": "https://www.facebook.com/events/3815076002002552/",
-      "source": "Dance In The City - DITC"
-    },
-    {
-      "title": "Viernes After Work Fiesta Caribeña",
+      "title": "Fiesta Caribeña · Especial Navidad",
       "venue": "Bandido Valencia",
       "city": "Valencia",
       "date": "2026-12-25",
@@ -38,8 +20,8 @@
       "source": "Salseando Hasta El Amanecer"
     },
     {
-      "title": "Fiesta Caribeña en Cachao",
-      "venue": "Cachao Valencia",
+      "title": "Fiesta Caribeña en Bandido",
+      "venue": "Bandido Valencia",
       "city": "Valencia",
       "date": "2026-12-26",
       "time": "17:45",
@@ -65,6 +47,15 @@
       "source": "BachamÍa"
     },
     {
+      "title": "Salsa vs Bachata · Sant Esteve",
+      "venue": "Sala Vivaldi, Barcelona",
+      "city": "Barcelona",
+      "date": "2026-12-26",
+      "time": "22:00",
+      "url": "https://www.facebook.com/events/1182919544127811/",
+      "source": "Multicultural Salsa&Bachata in Barcelona"
+    },
+    {
       "title": "Fiesta Caribeña en Tulum Valencia",
       "venue": "Tulum Valencia",
       "city": "Valencia",
@@ -72,6 +63,42 @@
       "time": "17:30",
       "url": "https://www.facebook.com/events/1124999149964493/",
       "source": "Salseando Hasta El Amanecer"
+    },
+    {
+      "title": "Agua Domingo · Soirée SBK",
+      "venue": "Quai de la Photo, Paris",
+      "city": "París",
+      "date": "2026-12-27",
+      "time": "18:45",
+      "url": "https://www.facebook.com/events/29381044781507343/",
+      "source": "Agua Party Paris"
+    },
+    {
+      "title": "Agua · Cours et soirée Rooftop",
+      "venue": "Quai Anatole France, Paris",
+      "city": "París",
+      "date": "2026-12-29",
+      "time": "18:45",
+      "url": "https://www.facebook.com/events/1404925658282779/",
+      "source": "Agua Party Paris"
+    },
+    {
+      "title": "DITC · Nouvel An",
+      "venue": "105 rue de Tolbiac, Paris 13e",
+      "city": "París",
+      "date": "2026-12-30",
+      "time": "20:00",
+      "url": "https://www.facebook.com/events/2317955358770126/",
+      "source": "Dance In The City - DITC"
+    },
+    {
+      "title": "Nochevieja Latina · El Sabor Cubí",
+      "venue": "El Sabor Cubí, Barcelona",
+      "city": "Barcelona",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "url": "https://www.facebook.com/events/2150857865534138/",
+      "source": "Multicultural Salsa&Bachata in Barcelona"
     },
     {
       "title": "Festa i Sopar Cap d'Any",
